@@ -22,7 +22,6 @@ This project predicts whether a patient has heart disease from 13 clinical featu
 | Recall | 0.90 | 0.89 |
 | F1-score | 0.86 | 0.82 |
 
-On the test set, the model correctly identified 93 of 105 patients with heart disease, with 28 false alarms.
 
 ## Tools
 Python, pandas, NumPy, Matplotlib, scikit-learn, Jupyter Notebook
