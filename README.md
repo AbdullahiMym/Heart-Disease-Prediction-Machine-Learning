@@ -33,5 +33,4 @@ Python, pandas, NumPy, Matplotlib, scikit-learn, Jupyter Notebook
 3. Open the notebook, set the data file path and run all cells
 
 ## Limitations
-- This dataset has not yet been checked for duplicate rows, which could make the test scores too high.
 - This is a learning project and should not be used for medical diagnosis.
